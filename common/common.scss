@@ -537,7 +537,7 @@
     }
 
     .number {
-      font-weight: 600;
+      font-weight: 500;
     }
   }
 
@@ -638,7 +638,7 @@
     height: auto;
     margin: 0;
     float: none;
-    border-radius: 0.5em;
+    border-radius: 16px;
     overflow: hidden;
     background-color: var(--primary-low);
     border: 1px solid var(--primary-low);
@@ -820,7 +820,7 @@
 .leaderboard.-minimal .user__name{
   font-size: 14px;
   color: #000000;
-  font-weight: 600;
+  font-weight: 500;
 }
 .leaderboard.-minimal .user__score{
     font-size: 14px;
@@ -849,7 +849,7 @@
   align-items: center;
   min-width: 0;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
 }
 .top-contributors--user-likes{
   font-size:14px;
@@ -895,6 +895,59 @@
 .navigation-controls{
   width:25%;
   margin-bottom:0;
+}
+
+body.tags-page .navigation-controls,
+body.navigation-category .navigation-controls,
+body.navigation-categories .navigation-controls{
+  width: auto;
+  margin-left: auto;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+
+  .fk-d-button-tooltip{
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  .fk-d-button-tooltip button{
+    width: auto;
+    padding-left: 1.25em;
+    padding-right: 1.25em;
+  }
+
+  #edit-tag,
+  .edit-category,
+  #create-category,
+  .tag-notifications-tracking,
+  .category-notifications-tracking,
+  .notifications-tracking-trigger-btn{
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
+    padding: 0;
+    background: #fff;
+    color: #222;
+    border-radius: 8px;
+  }
+
+  .categories-admin-dropdown,
+  .tag-category-admin-dropdown{
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  #edit-tag .d-icon,
+  .edit-category .d-icon,
+  #create-category .d-icon,
+  .tag-notifications-tracking .d-icon,
+  .category-notifications-tracking .d-icon{
+    color: #222;
+  }
 }
 .fk-d-button-tooltip{
   width: 100%;
