@@ -380,7 +380,8 @@
     box-sizing: border-box;
     min-width: 0; // 防止 grid 子元素溢出
     margin-bottom: 1em;
-    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.12), 0 0 6px 0 rgba(0, 0, 0, 0.08);
+    box-shadow:0px 2px 6px 0px rgba(0,0,0,0.06);
+    border: 1px solid #F1F1F1;
   }
 
   // 确保缩略图列包含所有内容，并放在第一行
@@ -783,7 +784,8 @@
 }
 // 排行榜样式
 .rs-component {
-  box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.12), 0 0 6px 0 rgba(0, 0, 0, 0.08);
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.06);
+  border: 1px solid #F1F1F1;
   padding:1.5em;
   border-radius: 1.5em;
 }
