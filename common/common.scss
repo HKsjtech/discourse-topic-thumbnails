@@ -382,6 +382,7 @@
     margin-bottom: 1em;
     box-shadow:0px 2px 6px 0px rgba(0,0,0,0.06);
     border: 1px solid #F1F1F1;
+    border-top: 1px solid #f1f1f1 !important;
   }
 
   // 确保缩略图列包含所有内容，并放在第一行
@@ -776,7 +777,7 @@
   }
 }
 .list-controls .combo-box .combo-box-header {
-  font-size: 14px;
+  font-size: 14px !important;
   font-weight: bold;
 }
 .topic-list.sticky-header .topic-list-header{
