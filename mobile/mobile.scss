@@ -71,4 +71,44 @@
   .topic-list-data {
     max-width: unset;
   }
+  .topic-thumbnail-blog-avatar{
+    width: 40px;
+    height: 40px;
+  }
+  .topic-thumbnail-blog-date{
+    font-size: 12px;
+  }
+}
+body.navigation-category .list-controls .navigation-container .navigation-controls,
+body.navigation-categories .list-controls .navigation-container .navigation-controls,
+body.tags-page .list-controls .navigation-container .navigation-controls,
+.list-controls .container .navigation-container .navigation-controls{
+  width: auto;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  margin-left: 0;
+  justify-content: flex-start;
+}
+.navigation-container{
+  gap:0.5em;
+}
+
+.list-controls .navigation-container .navigation-controls{
+  align-items: center;
+}
+
+.list-controls .navigation-container .navigation-controls .fk-d-button-tooltip,
+.list-controls .navigation-container .navigation-controls .fk-d-button-tooltip button,
+.list-controls .navigation-container .navigation-controls > .btn,
+.list-controls .navigation-container .navigation-controls #create-topic{
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  min-height: 44px;
+  max-height: 44px;
+  padding: 0;
+  flex: 0 0 44px;
+  align-self: center;
+  box-sizing: border-box;
 }
