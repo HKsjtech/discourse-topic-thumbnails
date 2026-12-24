@@ -956,10 +956,10 @@ body.navigation-categories .navigation-controls{
     color: #222;
   }
 }
-.fk-d-button-tooltip{
+.d-combo-button{
   width: 100%;
 }
-.navigation-controls .fk-d-button-tooltip button{
+.d-combo-button > .d-combo-button-button{
   width: 100%;
   height: 44px;
   background: #FF6D06;
@@ -968,7 +968,7 @@ body.navigation-categories .navigation-controls{
   font-size: 16px;
   font-weight: bold;
 }
-.fk-d-button-tooltip .btn .d-icon{
+.d-combo-button .d-icon{
   color: #fff;
 }
 #navigation-bar{
